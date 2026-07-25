@@ -1,0 +1,12 @@
+[project]
+name = "kindoom"
+version = "0.1.0"
+description = "Stream your PC desktop and play Doom on your Kindle"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.139.2",
+    "mss>=10.2.0",
+    "pillow>=12.3.0",
+    "uvicorn>=0.51.0",
+]

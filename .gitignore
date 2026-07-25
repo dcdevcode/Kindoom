@@ -1,0 +1,13 @@
+# Python cache generated when running Kindoom
+__pycache__/
+*.py[cod]
+
+# Local environment created by uv
+.venv/
+
+# Local Doom data 
+*.wad
+*.WAD
+
+# macOS metadata
+.DS_Store

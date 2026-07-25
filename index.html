@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1"
+    >
+
+    <title>Kindoom</title>
+
+    <style>
+        html,
+        body {
+            width: 100%;
+            height: 100%;
+            margin: 0;
+            overflow: hidden;
+            background: black;
+        }
+
+        #screen {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            width: 100vw;
+            height: 100vh;
+            object-fit: contain;
+            transform: translate(-50%, -50%);
+        }
+
+        @media (orientation: portrait) {
+            #screen {
+                width: 100vh;
+                height: 100vw;
+                transform: translate(-50%, -50%) rotate(90deg);
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <img id="screen" src="/frame.jpg" alt="Kindoom Screen" />
+
+    <script>
+        const screen = document.getElementById("screen");
+
+        function updateFrame() {
+            screen.src = "/frame.jpg?t=" + Date.now();
+        }
+
+        setInterval(updateFrame, 500);
+    </script>
+</body>
+</html>
